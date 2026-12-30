@@ -1,8 +1,10 @@
 # The Crafty Cookie — design concept notes
 
 **Unofficial design concept. Not affiliated with The Crafty Cookie.**
-Live demo: https://thanhvd1403.github.io/crafty-cookie-concept/
-Source: this folder (`index.html`, `styles.css`, `app.js`, `data.js`, `assets/`).
+
+- **Live demo:** https://raw.githack.com/thanhvd1403/crafty-cookie-concept/main/index.html
+- Source repo (public): https://github.com/thanhvd1403/crafty-cookie-concept — `index.html`, `styles.css`, `app.js`, `data.js`, `assets/`, `notes.md`
+- GitHub Pages address for the same repo: https://thanhvd1403.github.io/crafty-cookie-concept/ — Pages was still queued behind GitHub's build queue when this was submitted, so the working link to open right now is the first one. Both serve identical files from the same repo; the repo is public and permanent.
 
 ---
 
